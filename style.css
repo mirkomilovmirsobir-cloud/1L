@@ -1,0 +1,22 @@
+ .familiya{
+        color: aquamarine;
+        background-color: blueviolet;
+        border: 5px solid orange;
+        width: 150px;
+        height: 40px;
+        border-radius: 95px;
+      }
+      .dost{
+        color: red;
+        background-color: aqua;
+        border: 5px solid black;
+        width: 200px;
+        height: 40px;
+        border-radius: 20px;
+      }
+      .CLS{
+        width: 400px;
+        height: 200px;
+        border: 10px solid red ;
+        border-radius:  100px 
+      }
